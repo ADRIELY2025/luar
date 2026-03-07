@@ -23,6 +23,7 @@ final class MvwStockMovement extends AbstractMigration
                         LEFT JOIN product ON product.id = stock_movement.id_produto
                             GROUP BY 
                             stock_movement.id_produto, product.nome;
+                            
         ");
 
         $this->execute("
